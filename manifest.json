@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "description": "Magattack - a real-time magnet clustering party game for 2-6 players. Board shape and physics change nearly every match.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Mag Attack",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "MGA",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "227926"
+}
